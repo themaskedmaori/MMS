@@ -30,6 +30,25 @@
   </div>
  </section>
 </main>
+<div id="intro" hidden aria-hidden="true">
+ <video muted playsinline preload="auto"><source src="img/intro.webm" type="video/webm"><source src="img/intro.mp4" type="video/mp4"></video>
+ <span class="skip">Tap to skip</span>
+</div>
+<script>
+(function(){
+ var el=document.getElementById('intro');
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ try{ if(sessionStorage.getItem('mmsIntro')) return; sessionStorage.setItem('mmsIntro','1'); }catch(e){}
+ var v=el.querySelector('video'), done=false;
+ function close(){ if(done) return; done=true; el.classList.add('out'); setTimeout(function(){ el.remove(); },700); }
+ el.hidden=false;
+ el.addEventListener('click',close);
+ v.addEventListener('ended',function(){ setTimeout(close,900); });
+ v.addEventListener('error',close,true);
+ var p=v.play(); if(p&&p.catch) p.catch(close);
+ setTimeout(close,7000);
+})();
+</script>
 <footer>&copy; 2026 Masked Maori Studios</footer>
 </body>
 </html>
