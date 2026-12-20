@@ -48,9 +48,9 @@ footer{text-align:center;color:var(--dim);font-size:.8rem;padding:8px 12px;borde
 .aor small{position:absolute;bottom:10px;color:var(--dim);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase}
 /* stories */
 .book{display:grid;grid-template-columns:minmax(160px,250px) 1fr;gap:20px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;align-items:center}
-.cover{aspect-ratio:2/3;border-radius:6px 10px 10px 6px;background:linear-gradient(160deg,#2a0b0d,#0d0505 70%);border:1px solid #4a1418;box-shadow:inset 10px 0 0 rgba(0,0,0,.35),0 10px 30px rgba(0,0,0,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;position:relative;overflow:hidden;container-type:inline-size}
+.cover{aspect-ratio:2/3;border-radius:6px 10px 10px 6px;background:linear-gradient(160deg,#2a0b0d,#0d0505 70%);border:1px solid #4a1418;box-shadow:inset 10px 0 0 rgba(0,0,0,.35),0 10px 30px rgba(0,0,0,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding-top:38%;position:relative;overflow:hidden;container-type:inline-size}
 .cover b{font-family:Cinzel,serif;font-weight:900;font-size:19cqw;letter-spacing:.14em;color:#d9363e;text-shadow:0 0 18px rgba(217,54,62,.35)}
-.cover i{font-style:normal;color:var(--dim);font-size:6.5cqw;letter-spacing:.25em;text-transform:uppercase}
+.cover i{font-style:normal;color:var(--dim);font-size:8cqw;letter-spacing:.4em;text-transform:uppercase}
 .cover::after{content:"";position:absolute;top:0;left:52%;width:6px;height:38%;background:linear-gradient(#d9363e,#7a1015);border-radius:0 0 6px 6px;box-shadow:-34px 0 0 -1px #a3222a,26px 0 0 -2px #8d1a20}
 .book .body{display:flex;flex-direction:column;gap:9px}
 .book h2{font-size:1.6rem}
@@ -76,7 +76,9 @@ footer{text-align:center;color:var(--dim);font-size:.8rem;padding:8px 12px;borde
  .card .btn{padding:8px 18px;font-size:.9rem}
  .wrap{gap:10px}.wrap>.lead{display:none}
  .book{grid-template-columns:1fr;justify-items:center;gap:14px;padding:16px}
- .cover{width:min(150px,40vw)}
+ .cover{width:min(120px,30vw)}
+ .book .body{gap:6px}
+ .book p{font-size:.84rem!important;line-height:1.38;text-align:left}
  .book .body{align-items:center;text-align:center}
  .game{gap:9px}.banner{height:12dvh}.pitch{font-size:.86rem;line-height:1.35}
  .cols{grid-template-columns:1fr;gap:8px}.cols section{padding:8px 12px}.cols ul{font-size:.82rem;line-height:1.35}
@@ -105,7 +107,8 @@ footer{text-align:center;color:var(--dim);font-size:.8rem;padding:8px 12px;borde
  .card .btn{padding:6px 16px;font-size:.85rem}
  .card .go{padding-top:2px}
  .book{grid-template-columns:auto 1fr;padding:12px}
- .cover{height:62dvh}
+ .cover{height:56dvh}
+ .book .body{gap:5px}.book h2{font-size:1.15rem}.book p{font-size:.78rem;line-height:1.33}
  .aor small{display:none}
  .game{gap:6px}.banner{height:16dvh}.pitch{font-size:.8rem;line-height:1.3}
  .cols{gap:8px}.cols section{padding:6px 12px}.cols h2{font-size:.9rem;margin-bottom:2px}.cols ul{font-size:.78rem;line-height:1.3}
